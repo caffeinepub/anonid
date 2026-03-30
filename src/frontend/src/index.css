@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Page background: #EEF2F5 */
+    --background: 0.961 0.009 240;
+    --foreground: 0.13 0.012 245;
+
+    /* Card: white */
+    --card: 1 0 0;
+    --card-foreground: 0.13 0.012 245;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.13 0.012 245;
+
+    /* Primary: blue #2F80FF */
+    --primary: 0.58 0.2 264;
+    --primary-foreground: 1 0 0;
+
+    /* Secondary: navy #0B1220 */
+    --secondary: 0.14 0.025 252;
+    --secondary-foreground: 1 0 0;
+
+    --muted: 0.93 0.008 240;
+    --muted-foreground: 0.55 0.01 240;
+
+    /* Accent: teal #2B6F7A */
+    --accent: 0.5 0.07 210;
+    --accent-foreground: 1 0 0;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    --border: 0.9 0.008 240;
+    --input: 0.9 0.008 240;
+    --ring: 0.58 0.2 264;
+
+    /* Online green: #22C55E */
+    --success: 0.72 0.19 145;
+
+    --chart-1: 0.58 0.2 264;
+    --chart-2: 0.5 0.07 210;
+    --chart-3: 0.72 0.19 145;
+    --chart-4: 0.646 0.222 41.116;
+    --chart-5: 0.769 0.188 70.08;
+
+    --sidebar: 0.14 0.025 252;
+    --sidebar-foreground: 1 0 0;
+    --sidebar-primary: 0.58 0.2 264;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.2 0.03 252;
+    --sidebar-accent-foreground: 1 0 0;
+    --sidebar-border: 0.25 0.02 252;
+    --sidebar-ring: 0.58 0.2 264;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: "Inter", sans-serif;
+  }
+}
+
+@layer utilities {
+  .hero-bg {
+    background: linear-gradient(135deg, #0b1220 0%, #111a2a 60%, #0d1825 100%);
+  }
+
+  .hero-dots {
+    background-image: radial-gradient(
+      circle,
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    );
+    background-size: 24px 24px;
+  }
+
+  .btn-blue-gradient {
+    background: linear-gradient(135deg, #2f80ff 0%, #1e66f5 100%);
+  }
+
+  .btn-blue-gradient:hover {
+    background: linear-gradient(135deg, #4a95ff 0%, #2f80ff 100%);
+  }
+
+  .teal-frame {
+    background: linear-gradient(135deg, #2b6f7a 0%, #2f7b88 100%);
+  }
+
+  .browser-shadow {
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25), 0 8px 24px rgba(0, 0, 0, 0.15);
+  }
+
+  .card-shadow {
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08), 0 1px 4px rgba(0, 0, 0, 0.04);
+  }
+
+  .footer-bg {
+    background: #0b0f14;
+  }
+}
+
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
